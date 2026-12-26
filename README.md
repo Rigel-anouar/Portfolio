@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![Anouar Bensmail Portfolio Banner](./photo/banner.png)
+![Anouar Bensmail Portfolio Banner](./photo/banner-v2.png)
 
 ### **AI Video Creation · Creative Digital Content · Commercial AI Production · Software Development**
 
@@ -156,7 +156,7 @@ Portfolio/
 │   │   └── particles.min.js
 │   └── images/
 └── photo/
-    ├── banner.png              # Portfolio banner & README preview
+    ├── banner-v2.png           # Portfolio banner & README preview
     ├── img/                    # Personal photography (Visual Exploration)
     └── vedio/                  # Personal AI cinematic videos & posters
 ```
