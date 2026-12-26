@@ -4,844 +4,1130 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="keywords" content="Anouar Bensmail, Rigel, portfolio, AI video creator, social media content creator, software developer, Marrakech, Morocco" />
-    <meta name="description" content="Anouar Bensmail — AI Video Creator & Software Development Technician. Cinematic AI video production, digital content creation and full-stack software development." />
-    <!-- Custom CSS -->
+    <meta name="keywords" content="Anouar Bensmail, AI Video Creator, Commercial AI Production, Cinematic AI Filmmaking, Social Media Content Creator, Software Developer, Marrakech, Morocco">
+    <meta name="description" content="Anouar Bensmail — AI Video Creator, Digital Content Producer, and Software Development Technician based in Marrakech, Morocco. Personal AI cinema, commercial production capabilities, and software engineering projects.">
+    <meta property="og:title" content="Anouar Bensmail | AI Video Creator &amp; Software Developer">
+    <meta property="og:description" content="Personal AI cinematic films, commercial AI production experience, and full-stack software development projects.">
+    <meta property="og:type" content="website">
+    <!-- Stylesheet -->
     <link rel="stylesheet" href="./assets/css/style.css">
     <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" referrerpolicy="no-referrer">
     <!-- Favicon -->
-    <link id='favicon' rel="shortcut icon" href="photo/emoji.png" type="image/x-png">
-    <title>Anouar Bensmail | AI Video Creator & Developer Portfolio</title>
+    <link id="favicon" rel="shortcut icon" href="photo/emoji.png" type="image/png">
+    <title>Anouar Bensmail | AI Video Creator &amp; Software Developer</title>
 </head>
 <body>
 
-<!-- navbar starts -->
-<header>
-    <a href="#home" class="logo"><i class="fas fa-code"></i> Anouar</a>
+<!-- ==================== NAVBAR ==================== -->
+<header id="site-header">
+    <a href="#home" class="logo" aria-label="Anouar Bensmail Home">
+        <span class="logo-mark"><i class="fas fa-film"></i></span>
+        <span class="logo-text"><strong>Anouar</strong><span>Bensmail</span></span>
+    </a>
 
-    <div id="menu" class="fas fa-bars"></div>
-    <nav class="navbar">
+    <button id="menu" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <nav class="navbar" id="primary-nav" aria-label="Primary navigation">
         <ul>
             <li><a class="active" href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#ai-video">AI Video</a></li>
+            <li><a href="#ai-video">Cinema</a></li>
+            <li><a href="#commercial">Commercial</a></li>
             <li><a href="#experience">Experience</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#work">Projects</a></li>
+            <li><a href="#work">Development</a></li>
             <li><a href="#skills">Skills</a></li>
-            <li><a href="#photography">Photography</a></li>
-            <li><a href="#contact">Contact</a></li>
+            <li><a href="#visual-exploration">Visuals</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact" class="nav-cta">Contact</a></li>
         </ul>
     </nav>
 </header>
-<!-- navbar ends -->
 
+<main>
 
-<!-- hero section starts -->
+<!-- ==================== 1. HOME / HERO ==================== -->
 <section class="home" id="home">
-    <div id="particles-js"></div>
+    <div id="particles-js" aria-hidden="true"></div>
 
-    <div class="content">
-        <h2>Hi, I'm<br/> Anouar <span>Bensmail</span></h2>
-        <p>I create <span class="typing-text"></span></p>
-        <a href="#about" class="btn"><span>About Me</span>
-          <i class="fas fa-arrow-circle-down"></i>
-        </a>
-        <div class="socials">
-            <ul class="social-icons">
-              <li><a class="linkedin" aria-label="LinkedIn" href="https://www.linkedin.com/in/rigel-anouar-8005a1343/" target="_blank"><i class="fab fa-linkedin"></i></a></li>
-              <li><a class="github" aria-label="GitHub" href="https://github.com/Rigel-anouar" target="_blank"><i class="fab fa-github"></i></a></li>
-              <li><a class="instagram" aria-label="Instagram" href="https://www.instagram.com/rigel_anouar/" target="_blank"><i class="fab fa-instagram"></i></a></li>
-            </ul>
-          </div>
-    </div>
-    <div class="image">
-        <img draggable="false" class="tilt" src="photo/emoji.png" alt="Anouar Bensmail">
-    </div>
-</section>
-<!-- hero section ends -->
-
-
-<!-- about section starts -->
-<section class="about" id="about">
-    <h2 class="heading"><i class="fas fa-user-alt"></i> About <span>Me</span></h2>
-
-    <div class="row">
-
-    <div class="image">
-        <img draggable="false" class="tilt" src="photo/me.jpeg" alt="Anouar Bensmail">
-    </div>
-    <div class="content">
-        <h3>Anouar Bensmail</h3>
-        <span class="tag">AI Video Creator &amp; Software Development Technician</span>
-
-        <p>I combine cinematic AI video production and digital storytelling with a technical background in software development, building creative visual experiences and practical digital solutions. Based in Marrakech, Morocco — currently creating AI-powered content at Peritus Legal Solutions (UK) while continuing to develop software projects.</p>
-
-        <div class="box-container">
-            <div class="box">
-              <p><span>Email: </span>anouar.bensmail26@gmail.com</p>
-              <p><span>Phone: </span>+212 771 845 747</p>
+    <div class="home-inner">
+        <div class="content">
+            <div class="hero-badge">
+                <span class="dot" aria-hidden="true"></span>
+                <span>Open to Remote &amp; In-Person Opportunities</span>
             </div>
-            <div class="box">
-              <p><span>Location: </span>Marrakech, Morocco</p>
-              <p><span>Status: </span>AI Video Creator &amp; Open to Opportunities</p>
+
+            <h1>Anouar <span class="name-accent">Bensmail</span></h1>
+
+            <p class="hero-roles">
+                <span>I build &amp; direct</span>
+                <span class="typing-wrap"><span class="typing-text">AI Cinematic Films</span></span>
+            </p>
+
+            <p class="hero-summary">
+                Creative and technical professional combining AI-powered video production, cinematic storytelling, and commercial digital content with a solid background in software development.
+            </p>
+
+            <div class="hero-disciplines" aria-label="Core professional directions">
+                <span class="discipline-pill"><i class="fas fa-film"></i> AI Video Creation</span>
+                <span class="discipline-pill"><i class="fas fa-layer-group"></i> Creative Digital Content</span>
+                <span class="discipline-pill tech"><i class="fas fa-code"></i> Software Development</span>
+            </div>
+
+            <div class="hero-actions">
+                <a href="#ai-video" class="btn-primary">
+                    <i class="fas fa-play"></i>
+                    <span>Explore Creative Work</span>
+                </a>
+                <a href="#work" class="btn-secondary">
+                    <i class="fas fa-code"></i>
+                    <span>Explore Development</span>
+                </a>
+                <a href="#contact" class="btn-ghost">
+                    <i class="fas fa-envelope"></i>
+                    <span>Contact Me</span>
+                </a>
+            </div>
+
+            <div class="hero-footer-bar">
+                <div class="hero-stats" aria-label="Selected highlights">
+                    <div class="hero-stat">
+                        <small>Personal Film</small>
+                        <strong class="is-accent" data-count="121" data-suffix="K+" data-stat-key="featuredViews">121K+</strong>
+                        <span>Seven Sins Views</span>
+                    </div>
+                    <div class="hero-stat">
+                        <small>Commercial Output</small>
+                        <strong data-count="80" data-suffix="+" data-stat-key="adsProduced">80+</strong>
+                        <span>Video Ads Produced</span>
+                    </div>
+                    <div class="hero-stat">
+                        <small>Commercial Output</small>
+                        <strong data-count="19" data-suffix="" data-stat-key="carousels">19</strong>
+                        <span>Social Carousels</span>
+                    </div>
+                </div>
+
+                <ul class="social-icons" aria-label="Social links">
+                    <li><a class="linkedin" aria-label="LinkedIn" href="https://www.linkedin.com/in/rigel-anouar-8005a1343/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a></li>
+                    <li><a class="github" aria-label="GitHub" href="https://github.com/Rigel-anouar" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a></li>
+                    <li><a class="instagram" aria-label="Instagram" href="https://www.instagram.com/rigel_anouar/" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a></li>
+                </ul>
             </div>
         </div>
 
-        <div class="resumebtn">
-            <a href="./cv.html" target="_blank" class="btn"><span>View Resume</span>
-                <i class="fas fa-chevron-right"></i>
+        <div class="image-col">
+            <div class="hero-avatar-frame tilt">
+                <img draggable="false" src="photo/emoji.png" alt="Illustrated portrait of Anouar Bensmail">
+            </div>
+            <div class="hero-location-tag">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Marrakech, Morocco</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== 2. AI VIDEO & CINEMATIC WORK ==================== -->
+<section class="cinema-section" id="ai-video">
+    <div class="section-inner">
+        <div class="section-header">
+            <span class="section-eyebrow on-dark"><i class="fas fa-film"></i> Personal Films · RIGEL</span>
+            <h2 class="heading on-dark">AI Video &amp; <span>Cinematic Work</span></h2>
+            <p class="section-subtitle on-dark">
+                Original personal films built through generative AI, atmospheric direction, visual storytelling, and editorial pacing. Separate from commercial client work.
+            </p>
+        </div>
+
+        <!-- ★ FEATURED PERSONAL PROJECT: SEVEN SINS -->
+        <article class="featured-film" id="featured-film-card" aria-labelledby="featured-film-title">
+            <div class="featured-media">
+                <div class="featured-video-wrapper">
+                    <video
+                        id="featured-video-el"
+                        src="photo/vedio/THERE WERE SEVEN SINS.I BECAME THE EIGHTH.mp4"
+                        poster="photo/vedio/posters/sins_poster.jpg"
+                        controls
+                        preload="metadata"
+                        playsinline
+                        aria-label="There Were Seven Sins. I Became The Eighth. — AI Cinematic Video">
+                        Your browser does not support inline playback for this video codec.
+                    </video>
+                </div>
+            </div>
+
+            <div class="featured-info">
+                <div class="featured-top-row">
+                    <span class="featured-pill"><i class="fas fa-star"></i> Featured Film</span>
+                    <div class="video-metric-badge" aria-label="121K plus views">
+                        <i class="fas fa-eye" aria-hidden="true"></i>
+                        <span class="metric-number" data-count="121" data-suffix="K+" data-stat-key="featuredViews">121K+</span>
+                        <span class="metric-label">Views</span>
+                    </div>
+                </div>
+
+                <div>
+                    <span class="film-kicker">AI Cinematic Video · Original Creative Concept</span>
+                    <h3 id="featured-film-title">There Were Seven Sins. I Became The Eighth.</h3>
+                </div>
+
+                <p>
+                    An original dark cinematic AI short exploring a mysterious concept inspired by the seven deadly sins and an unexpected eighth identity. Opening on a solitary figure on a late-night subway beneath a blood-red &ldquo;SEVEN SINS&rdquo; title overlay, the piece unfolds into a tense, moody visual narrative.
+                </p>
+
+                <div class="featured-concept-box">
+                    <strong>Creative Concept</strong>
+                    <span>
+                        Conceived as a vertical-first psychological narrative designed to hold viewer tension from the opening subway frame through its final reveal — balancing grounded realism, dark mood lighting, and deliberate pacing.
+                    </span>
+                </div>
+
+                <div class="featured-meta-grid">
+                    <div class="featured-meta-item">
+                        <small>Format</small>
+                        <span>9:16 Vertical</span>
+                    </div>
+                    <div class="featured-meta-item">
+                        <small>Duration</small>
+                        <span>0:59 · 1080×1920</span>
+                    </div>
+                    <div class="featured-meta-item">
+                        <small>Tools</small>
+                        <span>Flow Omni 1.1 · CapCut</span>
+                    </div>
+                </div>
+
+                <div class="tech-tags" aria-label="Production techniques">
+                    <span class="tech-badge accent">AI Video Generation</span>
+                    <span class="tech-badge">Creative Direction</span>
+                    <span class="tech-badge">Cinematic Editing</span>
+                    <span class="tech-badge">Short-Form Storytelling</span>
+                    <span class="tech-badge">Flow Omni 1.1 Flash</span>
+                    <span class="tech-badge">CapCut</span>
+                </div>
+
+                <p class="featured-note">
+                    <i class="fas fa-info-circle" aria-hidden="true"></i>
+                    <span>Personal creative project — independent of Peritus Legal Solutions.</span>
+                </p>
+
+                <div class="featured-actions">
+                    <button type="button" class="btn-primary btn-sm" id="open-featured-modal">
+                        <i class="fas fa-expand"></i>
+                        <span>Watch &amp; Film Details</span>
+                    </button>
+                </div>
+            </div>
+        </article>
+
+        <!-- Secondary Personal Films Gallery (populated dynamically from assets/js/projects-data.js) -->
+        <div class="cinema-subhead">
+            <div>
+                <h3>Selected Personal Shorts</h3>
+                <p>Original AI-directed concepts exploring mood, identity, mythology, and scale.</p>
+            </div>
+        </div>
+
+        <div class="cinematic-grid" id="cinematic-grid" aria-live="polite">
+            <!-- Populated cleanly via assets/js/projects-data.js & assets/js/script.js -->
+        </div>
+    </div>
+</section>
+
+<!-- ==================== 3. COMMERCIAL AI PRODUCTION ==================== -->
+<section class="commercial-section" id="commercial">
+    <div class="section-inner">
+        <div class="section-header">
+            <span class="section-eyebrow on-dark-accent"><i class="fas fa-bullhorn"></i> Production Department</span>
+            <h2 class="heading on-dark on-dark-accent">Commercial AI <span>Production</span></h2>
+            <p class="section-subtitle on-dark">
+                AI-powered advertising, visual storytelling and digital content production for professional brands.
+            </p>
+        </div>
+
+        <div class="commercial-privacy-banner" role="note">
+            <div class="privacy-icon" aria-hidden="true">
+                <i class="fas fa-shield-alt"></i>
+            </div>
+            <div>
+                <h3>Confidential Client Deliverables — Capabilities Overview</h3>
+                <p>
+                    Commercial videos, advertisements, carousels, and internal campaign assets produced for my current employer remain strictly confidential and are not published here. This section presents my commercial production discipline, creative capabilities, and workflow — never exposed client files or fabricated campaigns.
+                </p>
+            </div>
+        </div>
+
+        <div class="capabilities-grid">
+            <article class="capability-card">
+                <div class="capability-head">
+                    <span class="capability-index">01</span>
+                    <i class="fas fa-video" aria-hidden="true"></i>
+                </div>
+                <h3>Commercial AI Video Production</h3>
+                <p>End-to-end creation of realistic, brand-aligned advertising videos built with modern generative AI pipelines and tight editorial execution.</p>
+            </article>
+
+            <article class="capability-card">
+                <div class="capability-head">
+                    <span class="capability-index">02</span>
+                    <i class="fas fa-ad" aria-hidden="true"></i>
+                </div>
+                <h3>AI Advertising</h3>
+                <p>High-volume commercial ad formats engineered for clarity, immediate visual attention, and digital marketing campaign consistency.</p>
+            </article>
+
+            <article class="capability-card">
+                <div class="capability-head">
+                    <span class="capability-index">03</span>
+                    <i class="fas fa-book-open" aria-hidden="true"></i>
+                </div>
+                <h3>Advertising Storytelling</h3>
+                <p>Structuring hook-to-message narratives that communicate real audience issues clearly, empathetically, and persuasively in seconds.</p>
+            </article>
+
+            <article class="capability-card">
+                <div class="capability-head">
+                    <span class="capability-index">04</span>
+                    <i class="fas fa-image" aria-hidden="true"></i>
+                </div>
+                <h3>AI Visual Generation</h3>
+                <p>Prompt-directed photographic stills, realistic environments, and cohesive scene assets tailored to specific commercial briefs.</p>
+            </article>
+
+            <article class="capability-card">
+                <div class="capability-head">
+                    <span class="capability-index">05</span>
+                    <i class="fas fa-mobile-alt" aria-hidden="true"></i>
+                </div>
+                <h3>Short-Form Social Media Content</h3>
+                <p>Platform-ready vertical and square content paced specifically for modern mobile feeds and rapid viewer comprehension.</p>
+            </article>
+
+            <article class="capability-card">
+                <div class="capability-head">
+                    <span class="capability-index">06</span>
+                    <i class="fas fa-compass" aria-hidden="true"></i>
+                </div>
+                <h3>Creative Direction</h3>
+                <p>Guiding visual tone, framing, lighting continuity, and concept development from initial brief through final cut.</p>
+            </article>
+
+            <article class="capability-card">
+                <div class="capability-head">
+                    <span class="capability-index">07</span>
+                    <i class="fas fa-cut" aria-hidden="true"></i>
+                </div>
+                <h3>Video Editing</h3>
+                <p>Rhythmic assembly, visual continuity, transitions, sound design, and pacing crafted for polished commercial presentation.</p>
+            </article>
+
+            <article class="capability-card">
+                <div class="capability-head">
+                    <span class="capability-index">08</span>
+                    <i class="fas fa-images" aria-hidden="true"></i>
+                </div>
+                <h3>Social Media Carousel Design</h3>
+                <p>Structured multi-slide visual carousels balancing clear typography, hierarchy, and concise commercial messaging.</p>
+            </article>
+
+            <article class="capability-card">
+                <div class="capability-head">
+                    <span class="capability-index">09</span>
+                    <i class="fas fa-eye" aria-hidden="true"></i>
+                </div>
+                <h3>Visual Communication</h3>
+                <p>Translating professional services and brand messages into accessible, visually credible assets built for UK-market audiences.</p>
+            </article>
+        </div>
+
+        <div class="production-workflow" aria-label="Commercial production workflow">
+            <p class="workflow-label"><i class="fas fa-stream"></i> &nbsp;Commercial Production Pipeline</p>
+            <div class="workflow-steps">
+                <div class="workflow-step">
+                    <span>STEP 01</span>
+                    <strong>Concept &amp; Narrative</strong>
+                    <p>Define the visual hook, message hierarchy, and audience angle.</p>
+                </div>
+                <div class="workflow-step">
+                    <span>STEP 02</span>
+                    <strong>AI Visual Generation</strong>
+                    <p>Produce consistent realistic scenes and tailored imagery via structured prompts.</p>
+                </div>
+                <div class="workflow-step">
+                    <span>STEP 03</span>
+                    <strong>Creative Direction</strong>
+                    <p>Maintain tone, framing, and brand-appropriate visual cohesion.</p>
+                </div>
+                <div class="workflow-step">
+                    <span>STEP 04</span>
+                    <strong>Edit &amp; Pacing</strong>
+                    <p>Cut, score, and refine timing for clarity and visual rhythm.</p>
+                </div>
+                <div class="workflow-step">
+                    <span>STEP 05</span>
+                    <strong>Campaign Delivery</strong>
+                    <p>Export clean, platform-ready video ads and social carousels.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== 4. PROFESSIONAL EXPERIENCE ==================== -->
+<section class="experience-section" id="experience">
+    <div class="section-inner">
+        <div class="section-header">
+            <span class="section-eyebrow on-light"><i class="fas fa-briefcase"></i> Career &amp; Production Output</span>
+            <h2 class="heading">Professional <span>Experience</span></h2>
+            <p class="section-subtitle">
+                Real-world commercial content production at scale alongside technical automation and independent software development.
+            </p>
+        </div>
+
+        <!-- ★ SPOTLIGHT CARD: PERITUS LEGAL SOLUTIONS -->
+        <article class="exp-spotlight" aria-labelledby="peritus-role">
+            <div class="exp-spotlight-header">
+                <div class="exp-role-meta">
+                    <span class="exp-current-badge"><i class="fas fa-circle" style="font-size:0.75rem;"></i> Current Role</span>
+                    <h3 id="peritus-role">AI Video Creator &amp; Social Media Content Creator</h3>
+                    <div class="exp-company-line">
+                        <strong>Peritus Legal Solutions</strong>
+                        <span><i class="fas fa-globe"></i>UK-based company · Marrakech, Morocco</span>
+                    </div>
+                </div>
+                <div class="exp-status-box">
+                    <strong>Present</strong>
+                    <span>Creative Production · UK Market</span>
+                </div>
+            </div>
+
+            <div class="exp-spotlight-body">
+                <!-- Personal Production Totals (distinct from 121K+ personal film views) -->
+                <div class="production-stats-grid" aria-label="Personal commercial production totals">
+                    <div class="production-stat-card">
+                        <span class="stat-big-number" data-count="80" data-suffix="+" data-stat-key="adsProduced">80+</span>
+                        <div class="stat-copy">
+                            <strong>Video Advertisements Produced</strong>
+                            <p>Personal creative production output for commercial digital marketing campaigns.</p>
+                        </div>
+                    </div>
+                    <div class="production-stat-card accent-stat">
+                        <span class="stat-big-number" data-count="19" data-suffix="" data-stat-key="carousels">19</span>
+                        <div class="stat-copy">
+                            <strong>Social Media Carousels Designed</strong>
+                            <p>Personal design output structured for clear digital communication.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="exp-responsibilities">
+                    <h4>Key Creative Production Responsibilities</h4>
+                    <ul class="exp-resp-grid">
+                        <li><i class="fas fa-check-circle" aria-hidden="true"></i><span>Produced more than 80 AI-powered video advertisements for commercial digital marketing campaigns.</span></li>
+                        <li><i class="fas fa-check-circle" aria-hidden="true"></i><span>Designed 19 structured social media carousels for digital platforms.</span></li>
+                        <li><i class="fas fa-check-circle" aria-hidden="true"></i><span>Developed creative concepts and advertising narratives tailored to brief requirements.</span></li>
+                        <li><i class="fas fa-check-circle" aria-hidden="true"></i><span>Generated realistic AI visuals and cinematic scenes using structured prompting workflows.</span></li>
+                        <li><i class="fas fa-check-circle" aria-hidden="true"></i><span>Created short-form advertising content formatted for digital platforms.</span></li>
+                        <li><i class="fas fa-check-circle" aria-hidden="true"></i><span>Applied visual storytelling and commercial communication across every deliverable.</span></li>
+                        <li><i class="fas fa-check-circle" aria-hidden="true"></i><span>Edited videos with close attention to pacing, composition, and visual consistency.</span></li>
+                        <li><i class="fas fa-check-circle" aria-hidden="true"></i><span>Contributed to creative content production targeted at the UK market using AI generation and editing tools.</span></li>
+                    </ul>
+                </div>
+
+                <div class="tech-tags" aria-label="Production focus tags">
+                    <span class="tech-badge on-light">Commercial AI Video</span>
+                    <span class="tech-badge on-light">Advertising Storytelling</span>
+                    <span class="tech-badge on-light">Creative Direction</span>
+                    <span class="tech-badge on-light">CapCut</span>
+                    <span class="tech-badge on-light">Carousel Design</span>
+                    <span class="tech-badge on-light">UK Market Content</span>
+                </div>
+
+                <!-- Associated Brands Subsection -->
+                <div class="associated-brands">
+                    <h4>Company &amp; Associated Brands</h4>
+                    <p class="brands-subtitle">
+                        Peritus Legal Solutions oversees these UK support brands within my creative production scope — no confidential deliverables are displayed here.
+                    </p>
+                    <div class="brands-grid">
+                        <div class="brand-card">
+                            <span class="brand-tag">Company</span>
+                            <h5>Peritus Legal Solutions</h5>
+                            <p>UK-based company with operations in Marrakech, Morocco delivering digital creative production and support across its UK service brands.</p>
+                            <span class="brand-note">UK · Marrakech, Morocco</span>
+                        </div>
+
+                        <div class="brand-card">
+                            <span class="brand-tag">Service Brand</span>
+                            <h5>Tenant Support Helpline</h5>
+                            <p>UK service (trading name of Alam Law Ltd, SRA-regulated) assisting social housing tenants with housing disrepair issues — including damp &amp; mould, leaks, property damage, and repair problems.</p>
+                            <a class="brand-link" href="https://tenantsupporthelpline.co.uk/" target="_blank" rel="noopener noreferrer">
+                                <span>Official Website</span>
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+
+                        <div class="brand-card">
+                            <span class="brand-tag">Service Brand</span>
+                            <h5>Criminal Injuries Helpline</h5>
+                            <p>UK service providing guidance and assistance for innocent victims of violent crime, assault, or abuse seeking compensation through the Criminal Injuries Compensation Authority (CICA) scheme.</p>
+                            <a class="brand-link" href="https://criminalinjurieshelpline.co.uk/" target="_blank" rel="noopener noreferrer">
+                                <span>Official Website</span>
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <!-- Secondary Experience Entries -->
+        <div class="exp-secondary-grid">
+            <article class="exp-card">
+                <div class="exp-card-top">
+                    <div>
+                        <h3>Stagiaire Développeur en Automatisation</h3>
+                        <p class="exp-card-org">Tectra — Marrakech, Morocco</p>
+                    </div>
+                    <span class="exp-card-date"><i class="fas fa-calendar-alt"></i> 2025</span>
+                </div>
+                <ul>
+                    <li>Developed a Python tool to automatically extract structured data (CIN, names, administrative details) from PDF files, processing 300+ documents.</li>
+                    <li>Built a data processing and mapping pipeline generating formatted Excel reports via <code>openpyxl</code>.</li>
+                    <li>Streamlined repetitive document workflows, substantially reducing manual processing time and human entry errors.</li>
+                </ul>
+                <div class="tech-tags">
+                    <span class="tech-badge on-light">Python</span>
+                    <span class="tech-badge on-light">openpyxl</span>
+                    <span class="tech-badge on-light">PDF Parsing</span>
+                    <span class="tech-badge on-light">Excel Automation</span>
+                </div>
+            </article>
+
+            <article class="exp-card">
+                <div class="exp-card-top">
+                    <div>
+                        <h3>Independent Software Developer</h3>
+                        <p class="exp-card-org">Personal &amp; Academic Engineering Projects</p>
+                    </div>
+                    <span class="exp-card-date"><i class="fas fa-calendar-alt"></i> 2024 – Present</span>
+                </div>
+                <ul>
+                    <li>Built <strong>EduSystem Alpha</strong> — a full-stack school management platform (PFE) with MVC architecture, MySQL optimization, and dual LLM backend.</li>
+                    <li>Engineered <strong>BEAT FORGE</strong>, a local CUDA-accelerated AI music generation API using FastAPI, PyTorch, and Next.js.</li>
+                    <li>Created the <strong>RIGEL</strong> Chrome new tab extension and a modular Python Instagram automation desktop app.</li>
+                </ul>
+                <div class="tech-tags">
+                    <span class="tech-badge on-light">Python</span>
+                    <span class="tech-badge on-light">Flask</span>
+                    <span class="tech-badge on-light">JavaScript</span>
+                    <span class="tech-badge on-light">MySQL</span>
+                    <span class="tech-badge on-light">PyTorch</span>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== 5. SOFTWARE DEVELOPMENT PROJECTS ==================== -->
+<section class="dev-section" id="work">
+    <div class="section-inner">
+        <div class="section-header">
+            <span class="section-eyebrow on-dark-tech"><i class="fas fa-laptop-code"></i> Engineering &amp; Software</span>
+            <h2 class="heading on-dark on-dark-tech">Software Development <span>Projects</span></h2>
+            <p class="section-subtitle on-dark">
+                An independent technical track spanning full-stack web platforms, AI engineering, browser extensions, and Python desktop automation.
+            </p>
+        </div>
+
+        <div class="dev-grid">
+            <!-- 1. EduSystem Alpha -->
+            <article class="dev-card span-wide">
+                <div class="dev-visual edusystem">
+                    <span class="dev-visual-badge">Final-Year Project (PFE)</span>
+                    <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+                </div>
+                <div class="dev-body">
+                    <span class="project-type">Full-Stack Web Platform</span>
+                    <h3>EduSystem Alpha</h3>
+                    <p>Full-stack school management platform with MVC architecture, secure authentication (bcrypt + RBAC), an 8-table MySQL relational database, autonomous DB Optimizer detecting SQL anti-patterns, and dual LLM backend (Ollama + Groq). Validated with 58 test cases.</p>
+                    <div class="tech-tags">
+                        <span class="tech-badge">Python</span>
+                        <span class="tech-badge">Flask</span>
+                        <span class="tech-badge">MySQL</span>
+                        <span class="tech-badge">Jinja2</span>
+                        <span class="tech-badge">Groq / LLM</span>
+                        <span class="tech-badge">Bootstrap</span>
+                    </div>
+                    <div class="dev-actions">
+                        <button type="button" class="dev-detail-btn" data-project-id="edusystem-alpha">
+                            <i class="fas fa-info-circle"></i> Project Details
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 2. BEAT FORGE -->
+            <article class="dev-card">
+                <div class="dev-visual beatforge">
+                    <span class="dev-visual-badge">AI API</span>
+                    <i class="fas fa-music" aria-hidden="true"></i>
+                </div>
+                <div class="dev-body">
+                    <span class="project-type">Local AI Music Generator</span>
+                    <h3>BEAT FORGE</h3>
+                    <p>Real-time AI music generation API optimized with CUDA. Features structured prompt intelligence, multi-candidate scoring, and long-form audio rendering with crossfade and mastering.</p>
+                    <div class="tech-tags">
+                        <span class="tech-badge">FastAPI</span>
+                        <span class="tech-badge">PyTorch</span>
+                        <span class="tech-badge">CUDA</span>
+                        <span class="tech-badge">MusicGen</span>
+                        <span class="tech-badge">Next.js</span>
+                    </div>
+                    <div class="dev-actions">
+                        <button type="button" class="dev-detail-btn" data-project-id="beat-forge">
+                            <i class="fas fa-info-circle"></i> Project Details
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 3. RIGEL Chrome Extension -->
+            <article class="dev-card">
+                <div class="dev-visual rigel-ext">
+                    <span class="dev-visual-badge">Manifest V3</span>
+                    <i class="fas fa-star" aria-hidden="true"></i>
+                </div>
+                <div class="dev-body">
+                    <span class="project-type">Chrome Extension</span>
+                    <h3>RIGEL — New Tab Extension</h3>
+                    <p>Custom Chrome new tab with an immersive space interface — Canvas API starfield, intelligent URL/search detection, live clock, dynamic greetings, adaptive theming, and LocalStorage persistence.</p>
+                    <div class="tech-tags">
+                        <span class="tech-badge">HTML5</span>
+                        <span class="tech-badge">CSS3</span>
+                        <span class="tech-badge">JavaScript</span>
+                        <span class="tech-badge">Canvas API</span>
+                        <span class="tech-badge">LocalStorage</span>
+                    </div>
+                    <div class="dev-actions">
+                        <button type="button" class="dev-detail-btn" data-project-id="rigel-extension">
+                            <i class="fas fa-info-circle"></i> Project Details
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 4. Instagram Automation Tool -->
+            <article class="dev-card">
+                <div class="dev-visual ig-auto">
+                    <span class="dev-visual-badge">Desktop App</span>
+                    <i class="fab fa-instagram" aria-hidden="true"></i>
+                </div>
+                <div class="dev-body">
+                    <span class="project-type">Python Desktop Application</span>
+                    <h3>Instagram Automation Tool</h3>
+                    <p>Desktop app automating Instagram subscription management via Selenium WebDriver with session handling, dark CustomTkinter UI, multithreaded execution, and structured session logging.</p>
+                    <div class="tech-tags">
+                        <span class="tech-badge">Python</span>
+                        <span class="tech-badge">Selenium</span>
+                        <span class="tech-badge">CustomTkinter</span>
+                        <span class="tech-badge">Multithreading</span>
+                    </div>
+                    <div class="dev-actions">
+                        <button type="button" class="dev-detail-btn" data-project-id="instagram-automation">
+                            <i class="fas fa-info-circle"></i> Project Details
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 5. Professional Portfolio -->
+            <article class="dev-card">
+                <div class="dev-visual">
+                    <span class="dev-visual-badge">Live Website</span>
+                    <img draggable="false" loading="lazy" decoding="async" src="photo/projects-preview.png" alt="Preview of Anouar Bensmail's portfolio website">
+                </div>
+                <div class="dev-body">
+                    <span class="project-type">Personal Website</span>
+                    <h3>Professional Portfolio</h3>
+                    <p>Responsive static website uniting creative direction and software engineering — featuring custom data-driven video showcases, interactive lightboxes, accessible modals, and smooth motion.</p>
+                    <div class="tech-tags">
+                        <span class="tech-badge">HTML5</span>
+                        <span class="tech-badge">CSS3</span>
+                        <span class="tech-badge">JavaScript</span>
+                        <span class="tech-badge">Bootstrap</span>
+                    </div>
+                    <div class="dev-actions">
+                        <button type="button" class="dev-detail-btn" data-project-id="portfolio-website">
+                            <i class="fas fa-info-circle"></i> Details
+                        </button>
+                        <a href="https://github.com/Rigel-anouar/Portfolio" class="dev-code-link" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-github"></i> View Code
+                        </a>
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        <div class="viewall">
+            <a href="projects/index.html" class="btn-ghost">
+                <span>View All Projects Page</span>
+                <i class="fas fa-arrow-right"></i>
             </a>
         </div>
-
-    </div>
     </div>
 </section>
-<!-- about section ends -->
 
-
-<!-- ================================================
-     AI VIDEO & DIGITAL CONTENT SECTION
-     ================================================ -->
-<section class="work" id="ai-video">
-
-  <h2 class="heading"><i class="fas fa-film"></i> AI Video &amp; <span>Digital Content</span></h2>
-
-  <p style="text-align:center; color:rgba(255,255,255,0.65); font-family:'Nunito',sans-serif; font-size:1.45rem; margin-top:-1rem; margin-bottom:2.5rem; max-width:700px; margin-left:auto; margin-right:auto;">
-    Creative AI-powered video production, cinematic storytelling and short-form visual content.
-  </p>
-
-  <div class="box-container" style="grid-template-columns: 1fr;">
-
-    <!-- ★ FEATURED VIDEO — THERE WERE SEVEN SINS. I BECAME THE EIGHTH. -->
-    <!-- PERFORMANCE METRIC: 50.7K+ views — edit this number here only -->
-    <div class="box video-featured-card" style="max-width: 900px; margin: 0 auto; width: 100%;">
-      <div class="video-featured-badge">
-        <i class="fas fa-star"></i> Featured
-      </div>
-      <div class="featured-video-wrapper">
-        <video
-          src="photo/vedio/THERE WERE SEVEN SINS.I BECAME THE EIGHTH.mp4"
-          controls
-          preload="metadata"
-          poster="photo/vedio/posters/sins_poster.jpg"
-        ></video>
-      </div>
-      <div class="content">
-        <div class="tag">
-          <h3>There Were Seven Sins. I Became The Eighth.</h3>
+<!-- ==================== 6. SKILLS & TECHNOLOGIES ==================== -->
+<section class="skills-section" id="skills">
+    <div class="section-inner">
+        <div class="section-header">
+            <span class="section-eyebrow on-dark"><i class="fas fa-layer-group"></i> Capabilities &amp; Stack</span>
+            <h2 class="heading on-dark">Skills &amp; <span>Technologies</span></h2>
+            <p class="section-subtitle on-dark">
+                Organized cleanly across creative production, generative AI tooling, video editing, and software development.
+            </p>
         </div>
-        <div class="desc">
-          <div class="video-meta-row">
-            <p class="project-type">AI Cinematic Video &nbsp;/&nbsp; Original Creative Concept</p>
-            <div class="video-metric-badge">
-              <i class="fas fa-eye"></i>
-              <span class="metric-number">50.7K+</span>
-              <span class="metric-label">Views</span>
+
+        <div class="skills-layout">
+            <!-- Creative & AI -->
+            <div class="skill-card">
+                <div class="skill-card-head">
+                    <div class="skill-card-icon"><i class="fas fa-magic"></i></div>
+                    <div>
+                        <h3>Creative &amp; AI</h3>
+                        <p class="skill-card-sub">Direction, narrative &amp; content production</p>
+                    </div>
+                </div>
+                <div class="skill-chip-list">
+                    <span class="skill-chip">AI Video Generation</span>
+                    <span class="skill-chip">AI Image Generation</span>
+                    <span class="skill-chip">Prompt Engineering</span>
+                    <span class="skill-chip">Creative Direction</span>
+                    <span class="skill-chip">Visual Storytelling</span>
+                    <span class="skill-chip">Commercial Advertising</span>
+                    <span class="skill-chip">Short-Form Content Production</span>
+                    <span class="skill-chip">Visual Composition</span>
+                </div>
             </div>
-          </div>
-          <p>An original dark cinematic AI video exploring a mysterious concept inspired by the seven deadly sins and an unexpected eighth identity. The video opens on a lone figure in a subway, surrounded by the atmospheric "SEVEN SINS" title overlay, before unfolding into a tense, moody visual narrative. Created through AI-assisted visual generation, creative direction and cinematic editing. Produced under the RIGEL creative brand.</p>
-          <div class="video-metric-detail">
-            <i class="fas fa-chart-line"></i>
-            <span>Reached <strong>50.7K+ views</strong> in approximately one week — and continued growing when last checked.</span>
-          </div>
-          <div class="tech-tags">
-            <span class="tech-badge">AI Video Generation</span>
-            <span class="tech-badge">Cinematic Editing</span>
-            <span class="tech-badge">Creative Direction</span>
-            <span class="tech-badge">CapCut</span>
-            <span class="tech-badge">Short-Form Content</span>
-            <span class="tech-badge">Flow Omni 1.1 Flash</span>
-          </div>
+
+            <!-- AI Tools -->
+            <div class="skill-card">
+                <div class="skill-card-head">
+                    <div class="skill-card-icon"><i class="fas fa-robot"></i></div>
+                    <div>
+                        <h3>AI Tools</h3>
+                        <p class="skill-card-sub">Generative video, image &amp; ideation platforms</p>
+                    </div>
+                </div>
+                <div class="skill-chip-list">
+                    <span class="skill-chip">Higgsfield</span>
+                    <span class="skill-chip">Kling AI</span>
+                    <span class="skill-chip">Flow</span>
+                    <span class="skill-chip">Leonardo AI</span>
+                    <span class="skill-chip">Meta AI</span>
+                    <span class="skill-chip">Gemini</span>
+                    <span class="skill-chip">ChatGPT</span>
+                </div>
+            </div>
+
+            <!-- Video Editing -->
+            <div class="skill-card">
+                <div class="skill-card-head">
+                    <div class="skill-card-icon"><i class="fas fa-cut"></i></div>
+                    <div>
+                        <h3>Video Editing</h3>
+                        <p class="skill-card-sub">Assembly, rhythm &amp; visual polish</p>
+                    </div>
+                </div>
+                <div class="skill-chip-list">
+                    <span class="skill-chip">CapCut</span>
+                    <span class="skill-chip">Video Editing</span>
+                    <span class="skill-chip">Sound Design</span>
+                    <span class="skill-chip">Visual Composition</span>
+                </div>
+            </div>
+
+            <!-- Software Development -->
+            <div class="skill-card">
+                <div class="skill-card-head">
+                    <div class="skill-card-icon"><i class="fas fa-code"></i></div>
+                    <div>
+                        <h3>Software Development</h3>
+                        <p class="skill-card-sub">Frontend, backend, databases &amp; tooling</p>
+                    </div>
+                </div>
+                <div class="skill-chip-list">
+                    <span class="skill-chip">HTML5</span>
+                    <span class="skill-chip">CSS3</span>
+                    <span class="skill-chip">JavaScript</span>
+                    <span class="skill-chip">Bootstrap</span>
+                    <span class="skill-chip">Tailwind CSS</span>
+                    <span class="skill-chip">Python</span>
+                    <span class="skill-chip">Flask</span>
+                    <span class="skill-chip">MySQL</span>
+                    <span class="skill-chip">Git</span>
+                </div>
+            </div>
         </div>
-      </div>
     </div>
-
-  </div><!-- end featured row -->
-
-  <!-- Secondary video pair -->
-  <div class="box-container" style="margin-top: 2.5rem;">
-
-    <!-- VIDEO PROJECT 02 — vedio1.mp4 -->
-    <!-- Surreal AI short: protagonist alone in white-robed faceless crowd — identity, conformity, isolation theme -->
-    <div class="box">
-      <video
-        src="photo/vedio/vedio1.mp4"
-        controls
-        preload="metadata"
-        poster="photo/vedio/posters/vedio1_poster.jpg"
-        style="width:100%; height:20rem; object-fit:cover; display:block; background:#000; border-radius:0;"
-      ></video>
-      <div class="content">
-        <div class="tag">
-          <h3>One Among the Faceless</h3>
-        </div>
-        <div class="desc">
-          <p class="project-type">AI Cinematic Short &nbsp;/&nbsp; Surreal Visual Concept</p>
-          <p>A solitary figure in a dark suit stands — then becomes visible — at the centre of a vast crowd of faceless, white-robed figures. A visual meditation on identity, individuality and the pressure to conform. Produced entirely with AI-assisted generation and cinematic scene composition.</p>
-          <div class="tech-tags">
-            <span class="tech-badge">AI Video Generation</span>
-            <span class="tech-badge">Visual Storytelling</span>
-            <span class="tech-badge">Surreal Concept</span>
-            <span class="tech-badge">Cinematic Composition</span>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- VIDEO PROJECT 03 — vedio2.mp4 -->
-    <!-- Epic dark fantasy cinematic: commander in white crusader cloak at the head of a vast armored medieval army -->
-    <div class="box">
-      <video
-        src="photo/vedio/vedio2.mp4"
-        controls
-        preload="metadata"
-        poster="photo/vedio/posters/vedio2_poster.jpg"
-        style="width:100%; height:20rem; object-fit:cover; display:block; background:#000; border-radius:0;"
-      ></video>
-      <div class="content">
-        <div class="tag">
-          <h3>The Last Crusade</h3>
-        </div>
-        <div class="desc">
-          <p class="project-type">AI Epic Cinematic &nbsp;/&nbsp; Dark Fantasy</p>
-          <p>A young commander in a white crusader cloak leads a vast armored army through a storm-lit battlefield. Dark crimson banners, iron helmets and a sense of imminent conflict dominate every frame. A high-production-value dark fantasy cinematic built entirely through AI-generated imagery and editorial pacing.</p>
-          <div class="tech-tags">
-            <span class="tech-badge">AI Video Generation</span>
-            <span class="tech-badge">Dark Fantasy</span>
-            <span class="tech-badge">Epic Cinematic</span>
-            <span class="tech-badge">Scene Direction</span>
-          </div>
-        </div>
-      </div>
-    </div>
-
-  </div>
-
 </section>
-<!-- ai video section ends -->
 
-
-<!-- experience section starts -->
-<section class="experience" id="experience">
-
-  <h2 class="heading"><i class="fas fa-briefcase"></i> Experience</h2>
-
-  <div class="timeline">
-
-    <!-- Peritus Legal Solutions — Most Recent -->
-    <div class="container right">
-      <div class="content">
-        <div class="tag" style="background: linear-gradient(135deg, #730397, #4a00a0);">
-          <h2>Peritus Legal Solutions &nbsp;&middot;&nbsp; <span style="font-size:1.2rem; opacity:0.85;">UK · Marrakech</span></h2>
+<!-- ==================== 7. VISUAL EXPLORATION ==================== -->
+<section class="exploration-section" id="visual-exploration">
+    <span id="photography" class="anchor-alias" aria-hidden="true"></span>
+    <div class="section-inner">
+        <div class="section-header">
+            <span class="section-eyebrow on-dark"><i class="fas fa-camera"></i> Personal Eye</span>
+            <h2 class="heading on-dark">Visual <span>Exploration</span></h2>
+            <p class="section-subtitle on-dark">
+                Personal photography — skies, light, textures, and coastal geometry. Click any frame to view full size.
+            </p>
         </div>
-        <div class="desc">
-            <h3>AI Video Creator &amp; Social Media Content Creator</h3>
-            <p class="exp-date"><i class="fas fa-calendar-alt"></i> 2026 – Present</p>
-            <ul class="exp-list">
-              <li>Creating AI-powered video content for social media platforms.</li>
-              <li>Developing creative concepts and visual storytelling for short-form content.</li>
-              <li>Producing videos for TikTok, Instagram Reels and YouTube Shorts.</li>
-              <li>Using AI generation tools and video editing software to develop engaging content.</li>
-            </ul>
-            <div class="exp-tech">
-              <span class="tech-badge dark">AI Video Generation</span>
-              <span class="tech-badge dark">CapCut</span>
-              <span class="tech-badge dark">Flow Omni 1.1 Flash</span>
-              <span class="tech-badge dark">Social Media</span>
-              <span class="tech-badge dark">Creative Direction</span>
-            </div>
+
+        <div class="exploration-grid">
+            <button type="button" class="photo-tile span-7" data-lightbox-index="0" data-src="photo/img/1.jpg" data-caption="Eclipse Over Storm Clouds">
+                <img loading="lazy" decoding="async" src="photo/img/1.jpg" alt="Crescent solar eclipse glowing orange through dark storm clouds">
+                <span class="photo-overlay">
+                    <span>Eclipse Over Storm Clouds</span>
+                    <i class="fas fa-expand" aria-hidden="true"></i>
+                </span>
+            </button>
+
+            <button type="button" class="photo-tile span-5-tall" data-lightbox-index="1" data-src="photo/img/4.jpg" data-caption="Atlantic Framed in Stone">
+                <img loading="lazy" decoding="async" src="photo/img/4.jpg" alt="Ocean waves framed through a jagged coastal rock opening">
+                <span class="photo-overlay">
+                    <span>Atlantic Framed in Stone</span>
+                    <i class="fas fa-expand" aria-hidden="true"></i>
+                </span>
+            </button>
+
+            <button type="button" class="photo-tile span-6" data-lightbox-index="2" data-src="photo/img/2.jpg" data-caption="Golden Hour Light Rays">
+                <img loading="lazy" decoding="async" src="photo/img/2.jpg" alt="Golden sun rays radiating behind dark clouds at dusk">
+                <span class="photo-overlay">
+                    <span>Golden Hour Light Rays</span>
+                    <i class="fas fa-expand" aria-hidden="true"></i>
+                </span>
+            </button>
+
+            <button type="button" class="photo-tile span-6" data-lightbox-index="3" data-src="photo/img/5.jpg" data-caption="Coastal Boats &amp; Sea Air">
+                <img loading="lazy" decoding="async" src="photo/img/5.jpg" alt="Wooden fishing boats resting on a sandy beach with seagulls flying above the waves">
+                <span class="photo-overlay">
+                    <span>Coastal Boats &amp; Sea Air</span>
+                    <i class="fas fa-expand" aria-hidden="true"></i>
+                </span>
+            </button>
         </div>
-      </div>
     </div>
-
-    <!-- Tectra -->
-    <div class="container left">
-      <div class="content">
-        <div class="tag">
-          <h2>Tectra — Marrakech</h2>
-        </div>
-        <div class="desc">
-            <h3>Stagiaire Développeur en Automatisation</h3>
-            <p class="exp-date"><i class="fas fa-calendar-alt"></i> 2025</p>
-            <ul class="exp-list">
-              <li>Developed a Python tool to automatically extract data (CIN, names…) from PDF files, processing 300+ documents that replaced a manual process.</li>
-              <li>Built a data processing and mapping pipeline to generate structured Excel reports via openpyxl.</li>
-              <li>Optimised the workflow, reducing processing time by ~60–70% and significantly reducing human errors.</li>
-            </ul>
-            <div class="exp-tech">
-              <span class="tech-badge dark">Python</span>
-              <span class="tech-badge dark">openpyxl</span>
-              <span class="tech-badge dark">PDF Parsing</span>
-              <span class="tech-badge dark">Excel Automation</span>
-            </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Personal Projects -->
-    <div class="container right">
-      <div class="content">
-        <div class="tag">
-          <h2>Personal Projects</h2>
-        </div>
-        <div class="desc">
-            <h3>Independent Developer</h3>
-            <p class="exp-date"><i class="fas fa-calendar-alt"></i> 2024 – Present</p>
-            <ul class="exp-list">
-              <li>Built EduSystem Alpha — a full-stack school management platform as my final year project (PFE), integrating a custom DB optimiser and LLM backend.</li>
-              <li>Developed BEAT FORGE, a real-time AI music generation API using PyTorch and CUDA.</li>
-              <li>Created RIGEL, a Chrome extension with immersive space UI and adaptive theming.</li>
-              <li>Built an Instagram automation desktop app using Python, Selenium, and CustomTkinter.</li>
-            </ul>
-            <div class="exp-tech">
-              <span class="tech-badge dark">Python</span>
-              <span class="tech-badge dark">Flask</span>
-              <span class="tech-badge dark">FastAPI</span>
-              <span class="tech-badge dark">PyTorch</span>
-              <span class="tech-badge dark">JavaScript</span>
-              <span class="tech-badge dark">MySQL</span>
-            </div>
-        </div>
-      </div>
-    </div>
-
-  </div>
-
 </section>
-<!-- experience section ends -->
 
-
-<!-- education section starts -->
-<section class="education" id="education">
-
-  <h1 class="heading"><i class="fas fa-graduation-cap"></i> My <span>Education</span></h1>
-
-    <p class="qoute">"Education is not the learning of facts, but the training of the mind to think."</p>
-
-    <div class="box-container">
-
-    <div class="box">
-        <div class="image">
-        <img draggable="false" src="photo/Racine.jpg" alt="École Racine">
+<!-- ==================== 8. ABOUT ME & EDUCATION ==================== -->
+<section class="about-section" id="about">
+    <div class="section-inner">
+        <div class="section-header">
+            <span class="section-eyebrow on-light"><i class="fas fa-user"></i> Background</span>
+            <h2 class="heading">About <span>Me</span></h2>
         </div>
-        <div class="content">
-        <h3>Technicien Spécialisé en Développement Informatique <span class="edu-tag">Bac+2 &nbsp;/&nbsp; Web &amp; Logiciel</span></h3>
-        <p>École Racine — Marrakech
-            <a class="edu-link" aria-label="Instagram" href="https://www.instagram.com/ecole_racine/" target="_blank"><i class="fab fa-instagram"></i></a>
-            <a class="edu-link" aria-label="LinkedIn" href="https://www.linkedin.com/school/ecoleracine/posts/?feedView=all" target="_blank"><i class="fab fa-linkedin"></i></a>
-        </p>
-        <h4>2024 – 2026 &nbsp;|&nbsp; Diplôme obtenu</h4>
+
+        <div class="about-grid">
+            <div class="about-photo-wrap">
+                <img draggable="false" loading="lazy" src="photo/me.jpeg" alt="Portrait of Anouar Bensmail">
+            </div>
+
+            <div class="about-content">
+                <h3>Anouar Bensmail</h3>
+                <span class="about-role-tag"><i class="fas fa-bolt"></i> AI Video Creator · Content Producer · Software Developer</span>
+
+                <p>
+                    I am a creative and technical professional interested in AI-powered video production, digital content creation, cinematic storytelling, and software development. Producing original personal AI films alongside commercial content at Peritus Legal Solutions, I bring both an eye for visual pacing and the technical discipline of a trained developer.
+                </p>
+                <p>
+                    Combining technical development knowledge with creative production skills helps me build faster workflows, approach visual problems systematically, and contribute comfortably across creative studios, digital media teams, and software environments. I am open to both remote and in-person opportunities where the work and conditions are worthwhile.
+                </p>
+
+                <div class="about-facts">
+                    <div class="about-fact">
+                        <small>Email</small>
+                        <a href="mailto:anouar.bensmail26@gmail.com">anouar.bensmail26@gmail.com</a>
+                    </div>
+                    <div class="about-fact">
+                        <small>Phone</small>
+                        <a href="tel:+212771845747">+212 771 845 747</a>
+                    </div>
+                    <div class="about-fact">
+                        <small>Location</small>
+                        <span>Marrakech, Morocco</span>
+                    </div>
+                    <div class="about-fact">
+                        <small>Availability</small>
+                        <span>Remote &amp; In-Person Opportunities</span>
+                    </div>
+                </div>
+
+                <div class="about-actions">
+                    <a href="./cv.html" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                        <i class="fas fa-file-alt"></i>
+                        <span>View Resume</span>
+                    </a>
+                    <a href="#contact" class="btn-primary">
+                        <i class="fas fa-paper-plane"></i>
+                        <span>Let&rsquo;s Talk</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Integrated Education Subsection (preserves #education anchor!) -->
+        <div class="education-subsection" id="education">
+            <div class="education-subhead">
+                <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+                <h3>Education</h3>
+            </div>
+
+            <div class="education-grid">
+                <article class="edu-card">
+                    <div class="edu-image">
+                        <img draggable="false" loading="lazy" src="photo/Racine.jpg" alt="École Racine in Marrakech">
+                    </div>
+                    <div class="edu-content">
+                        <h4>Diplôme de Technicien Spécialisé en Développement Informatique</h4>
+                        <p class="edu-school">
+                            École Racine — Marrakech
+                            <a aria-label="École Racine Instagram" href="https://www.instagram.com/ecole_racine/" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                            <a aria-label="École Racine LinkedIn" href="https://www.linkedin.com/school/ecoleracine/posts/?feedView=all" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
+                        </p>
+                        <span class="edu-status"><i class="fas fa-check-circle"></i> Diplôme obtenu · 2024 – 2026</span>
+                    </div>
+                </article>
+
+                <article class="edu-card">
+                    <div class="edu-image">
+                        <img draggable="false" loading="lazy" src="photo/Chkili.jpg" alt="Lycée Chkili in Marrakech">
+                    </div>
+                    <div class="edu-content">
+                        <h4>Baccalauréat Sciences Physiques</h4>
+                        <p class="edu-school">Lycée Chkili — Marrakech</p>
+                        <span class="edu-status"><i class="fas fa-check-circle"></i> Completed · 2022 – 2023</span>
+                    </div>
+                </article>
+            </div>
         </div>
     </div>
+</section>
 
-    <div class="box">
-        <div class="image">
-        <img draggable="false" src="photo/Chkili.jpg" alt="Lycée Chkili">
+<!-- ==================== 9. CONTACT ==================== -->
+<section class="contact-section" id="contact">
+    <div class="section-inner">
+        <div class="section-header">
+            <span class="section-eyebrow on-dark-tech"><i class="fas fa-envelope"></i> Start a Conversation</span>
+            <h2 class="heading on-dark on-dark-tech">Get in <span>Touch</span></h2>
+            <p class="section-subtitle on-dark">
+                Interested in collaborating on AI video creation, digital content production, video editing, or software development? Send a message directly below.
+            </p>
         </div>
-        <div class="content">
-        <h3>Baccalauréat Sciences Physiques</h3>
-        <p>Lycée Chkili — Marrakech</p>
-        <h4>2022 – 2023 &nbsp;|&nbsp; Completed</h4>
+
+        <div class="contact-grid">
+            <div class="contact-info-card">
+                <div>
+                    <h3>Let&rsquo;s build something compelling together.</h3>
+                    <p>
+                        Available for full-time roles, remote collaborations, and creative or technical projects where craft and clear communication matter.
+                    </p>
+                </div>
+
+                <div class="contact-direct-list">
+                    <a href="mailto:anouar.bensmail26@gmail.com" class="contact-direct-item">
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                        <div>
+                            <small>Email</small>
+                            <span>anouar.bensmail26@gmail.com</span>
+                        </div>
+                    </a>
+
+                    <a href="tel:+212771845747" class="contact-direct-item">
+                        <i class="fas fa-phone-alt" aria-hidden="true"></i>
+                        <div>
+                            <small>Phone</small>
+                            <span>+212 771 845 747</span>
+                        </div>
+                    </a>
+
+                    <div class="contact-direct-item">
+                        <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                        <div>
+                            <small>Location</small>
+                            <span>Marrakech, Morocco</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-socials" aria-label="Social profiles">
+                    <a href="https://www.linkedin.com/in/rigel-anouar-8005a1343/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/Rigel-anouar" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                    <a href="https://www.instagram.com/rigel_anouar/" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="contact-form-card">
+                <div class="form-card-header">
+                    <h3>Send a Direct Message</h3>
+                    <p>Fill out the form below — messages are delivered straight to my inbox via Web3Forms.</p>
+                </div>
+
+                <!-- Web3Forms static contact form -->
+                <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+                    <input type="hidden" name="access_key" id="web3forms-access-key" value="d7b3f73a-90ac-46e8-8b16-2e181fb8c58d">
+                    <input type="hidden" name="subject" value="New Portfolio Inquiry — Anouar Bensmail">
+                    <input type="hidden" name="from_name" value="Anouar Bensmail Portfolio">
+                    <!-- Honeypot spam protection (must stay unchecked and hidden from real users) -->
+                    <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="contact-name">Full Name <span class="req-mark" aria-hidden="true">*</span></label>
+                            <div class="input-wrap">
+                                <input id="contact-name" type="text" name="name" placeholder="Your full name" required autocomplete="name">
+                                <i class="fas fa-user" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                        <div class="form-field">
+                            <label for="contact-email">Email Address <span class="req-mark" aria-hidden="true">*</span></label>
+                            <div class="input-wrap">
+                                <input id="contact-email" type="email" name="email" placeholder="you@example.com" required autocomplete="email">
+                                <i class="fas fa-envelope" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="contact-phone">Phone Number <span class="opt-mark">(optional)</span></label>
+                        <div class="input-wrap">
+                            <input id="contact-phone" type="tel" name="phone" placeholder="+212 ..." autocomplete="tel">
+                            <i class="fas fa-phone-alt" aria-hidden="true"></i>
+                        </div>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="contact-message">Message <span class="req-mark" aria-hidden="true">*</span></label>
+                        <div class="input-wrap textarea-wrap">
+                            <textarea id="contact-message" name="message" placeholder="Tell me about the opportunity, project, or collaboration..." required></textarea>
+                            <i class="fas fa-comment-dots" aria-hidden="true"></i>
+                        </div>
+                    </div>
+
+                    <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+
+                    <div class="contact-submit-row">
+                        <span class="spam-note"><i class="fas fa-shield-alt" aria-hidden="true"></i> Protected against spam</span>
+                        <button type="submit" class="btn-primary" id="contact-submit-btn">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </form>
+            </div>
         </div>
     </div>
+</section>
 
+</main>
+
+<!-- ==================== FOOTER ==================== -->
+<footer class="footer">
+    <div class="footer-inner">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>Anouar <span>Bensmail</span></h3>
+                <p>
+                    AI Video Creator, Digital Content Producer, and Software Development Technician based in Marrakech, Morocco — combining visual storytelling with practical technology.
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Explore</h4>
+                <ul class="footer-links">
+                    <li><a href="#ai-video"><i class="fas fa-chevron-right"></i> AI Video &amp; Cinema</a></li>
+                    <li><a href="#commercial"><i class="fas fa-chevron-right"></i> Commercial Production</a></li>
+                    <li><a href="#experience"><i class="fas fa-chevron-right"></i> Experience</a></li>
+                    <li><a href="#work"><i class="fas fa-chevron-right"></i> Software Projects</a></li>
+                    <li><a href="#skills"><i class="fas fa-chevron-right"></i> Skills &amp; Tech</a></li>
+                    <li><a href="#visual-exploration"><i class="fas fa-chevron-right"></i> Visual Exploration</a></li>
+                    <li><a href="#about"><i class="fas fa-chevron-right"></i> About &amp; Education</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Connect</h4>
+                <ul class="footer-links">
+                    <li><a href="mailto:anouar.bensmail26@gmail.com"><i class="fas fa-envelope"></i> anouar.bensmail26@gmail.com</a></li>
+                    <li><a href="tel:+212771845747"><i class="fas fa-phone-alt"></i> +212 771 845 747</a></li>
+                    <li><span class="footer-contact-line"><i class="fas fa-map-marker-alt"></i> Marrakech, Morocco</span></li>
+                    <li><a href="./cv.html" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-alt"></i> View Resume</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 <a href="#home">Anouar Bensmail</a>. All rights reserved.</p>
+            <p>AI Video Creation · Commercial Content · Software Development</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Scroll to Top -->
+<a href="#home" aria-label="Scroll back to top" id="scroll-top"><i class="fas fa-angle-up"></i></a>
+
+<!-- ==================== FILM DETAILS & PLAYER MODAL ==================== -->
+<div class="rigel-modal" id="film-modal" role="dialog" aria-modal="true" aria-labelledby="film-modal-title" aria-hidden="true">
+    <div class="modal-dialog">
+        <button type="button" class="modal-close" data-close-modal aria-label="Close film modal">
+            <i class="fas fa-times"></i>
+        </button>
+        <div class="modal-video-stage" id="film-modal-video-stage"></div>
+        <div class="modal-body" id="film-modal-body"></div>
+    </div>
 </div>
-</section>
-<!-- education section ends -->
 
-
-<!-- work / projects section starts -->
-<section class="work" id="work">
-
-  <h2 class="heading"><i class="fas fa-laptop-code"></i> Projects <span>Built</span></h2>
-
-  <div class="box-container">
-
-    <!-- Project 1: EduSystem Alpha -->
-    <div class="box tilt">
-      <div class="project-img-placeholder" style="background: linear-gradient(135deg, #1a237e, #283593);">
-        <i class="fas fa-graduation-cap project-placeholder-icon"></i>
-      </div>
-      <div class="content">
-        <div class="tag">
-          <h3>EduSystem Alpha</h3>
-        </div>
-        <div class="desc">
-          <p class="project-type">School Management Platform (PFE)</p>
-          <p>Full-stack school management platform with MVC architecture, secure authentication (bcrypt + RBAC), 8-table MySQL database, autonomous DB Optimizer module detecting SQL anti-patterns, and dual LLM backend (Ollama + Groq). Validated with 58 test cases.</p>
-          <div class="tech-tags">
-            <span class="tech-badge">Python</span>
-            <span class="tech-badge">Flask</span>
-            <span class="tech-badge">MySQL</span>
-            <span class="tech-badge">Jinja2</span>
-            <span class="tech-badge">Groq/LLM</span>
-            <span class="tech-badge">Bootstrap</span>
-          </div>
-        </div>
-      </div>
+<!-- ==================== SOFTWARE PROJECT DETAILS MODAL ==================== -->
+<div class="rigel-modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="project-modal-title" aria-hidden="true">
+    <div class="modal-dialog">
+        <button type="button" class="modal-close" data-close-modal aria-label="Close project modal">
+            <i class="fas fa-times"></i>
+        </button>
+        <div class="modal-body" id="project-modal-body"></div>
     </div>
-
-    <!-- Project 2: BEAT FORGE -->
-    <div class="box tilt">
-      <div class="project-img-placeholder" style="background: linear-gradient(135deg, #4a148c, #6a1b9a);">
-        <i class="fas fa-music project-placeholder-icon"></i>
-      </div>
-      <div class="content">
-        <div class="tag">
-          <h3>BEAT FORGE</h3>
-        </div>
-        <div class="desc">
-          <p class="project-type">Local AI Music Generator</p>
-          <p>Real-time AI music generation API optimised with CUDA. Features structured prompt intelligence with controllable generation parameters, multi-candidate pipeline with heuristic scoring, and long-form audio rendering with crossfade and mastering.</p>
-          <div class="tech-tags">
-            <span class="tech-badge">FastAPI</span>
-            <span class="tech-badge">PyTorch</span>
-            <span class="tech-badge">CUDA</span>
-            <span class="tech-badge">MusicGen</span>
-            <span class="tech-badge">Next.js</span>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Project 3: RIGEL Chrome Extension -->
-    <div class="box tilt">
-      <div class="project-img-placeholder" style="background: linear-gradient(135deg, #0d1b2a, #1b2838);">
-        <i class="fas fa-star project-placeholder-icon"></i>
-      </div>
-      <div class="content">
-        <div class="tag">
-          <h3>RIGEL — New Tab Extension</h3>
-        </div>
-        <div class="desc">
-          <p class="project-type">Chrome Extension</p>
-          <p>Custom Chrome new tab extension with an immersive space interface — animated starfield via Canvas API, intelligent URL/search detection, real-time clock, dynamic greetings, adaptive background theming, glassmorphism design, and Manifest V3 compliance.</p>
-          <div class="tech-tags">
-            <span class="tech-badge">HTML5</span>
-            <span class="tech-badge">CSS3</span>
-            <span class="tech-badge">JavaScript</span>
-            <span class="tech-badge">Canvas API</span>
-            <span class="tech-badge">LocalStorage</span>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Project 4: Instagram Automation -->
-    <div class="box tilt">
-      <div class="project-img-placeholder" style="background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);">
-        <i class="fab fa-instagram project-placeholder-icon"></i>
-      </div>
-      <div class="content">
-        <div class="tag">
-          <h3>Instagram Automation Tool</h3>
-        </div>
-        <div class="desc">
-          <p class="project-type">Python Desktop Application</p>
-          <p>Desktop app automating Instagram subscription management via Selenium WebDriver with secure session storage, modern CustomTkinter dark UI, multithread execution for responsiveness, full session logging with stats, and a modular architecture (main.py, ui.py, bot.py).</p>
-          <div class="tech-tags">
-            <span class="tech-badge">Python</span>
-            <span class="tech-badge">Selenium</span>
-            <span class="tech-badge">CustomTkinter</span>
-            <span class="tech-badge">Multithreading</span>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Project 5: Portfolio -->
-    <div class="box tilt">
-      <img draggable="false" src="photo/projects-preview.png" alt="Portfolio Website" />
-      <div class="content">
-        <div class="tag">
-          <h3>Professional Portfolio</h3>
-        </div>
-        <div class="desc">
-          <p class="project-type">Personal Website</p>
-          <p>This portfolio — a responsive personal website showcasing projects, skills, and experience. Features particle animations, scroll reveal effects, tilt.js cards, and a working contact form.</p>
-          <div class="tech-tags">
-            <span class="tech-badge">HTML5</span>
-            <span class="tech-badge">CSS3</span>
-            <span class="tech-badge">JavaScript</span>
-            <span class="tech-badge">Bootstrap</span>
-          </div>
-          <div class="btns">
-            <a href="https://github.com/Rigel-anouar/Portfolio" class="btn btn-code" target="_blank"><i class="fab fa-github"></i> View Code</a>
-          </div>
-        </div>
-      </div>
-    </div>
-
 </div>
 
-<div class="viewall">
-  <a href="projects/index.html" class="btn"><span>All Projects</span>
-    <i class="fas fa-arrow-right"></i>
-  </a>
+<!-- ==================== PHOTOGRAPHY LIGHTBOX ==================== -->
+<div class="rigel-modal" id="photo-lightbox" role="dialog" aria-modal="true" aria-label="Full-size photograph viewer" aria-hidden="true">
+    <div class="lightbox-dialog">
+        <button type="button" class="modal-close" data-close-modal aria-label="Close photograph viewer">
+            <i class="fas fa-times"></i>
+        </button>
+        <div class="lightbox-stage">
+            <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous photograph">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <img id="lightbox-img" src="" alt="">
+            <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next photograph">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+        <div class="lightbox-caption">
+            <span id="lightbox-caption-text"></span>
+            <span class="lightbox-counter" id="lightbox-counter"></span>
+        </div>
+    </div>
 </div>
 
-</section>
-<!-- work / projects section ends -->
-
-
-<!-- skills section starts -->
-<section class="skills" id="skills">
-    <h2 class="heading"><i class="fas fa-laptop-code"></i> Skills &amp; <span>Technologies</span></h2>
-
-    <div class="skills-grid-wrapper">
-
-        <!-- Creative & AI Video -->
-        <div class="skill-category-block">
-            <h4 class="skill-category-title"><i class="fas fa-film" style="margin-right:0.6rem;opacity:0.8;"></i>Creative &amp; AI Video</h4>
-
-            <!-- AI Video Generation Tools sub-label -->
-            <p class="skill-sub-label">Video Generation</p>
-            <div class="skills-row" style="margin-bottom:1.4rem;">
-                <div class="bar">
-                    <div class="info">
-                        <span class="skill-letter" style="background: linear-gradient(135deg,#730397,#4a00a0)">AI</span>
-                        <span>AI Video Generation</span>
-                    </div>
-                </div>
-                <div class="bar">
-                    <div class="info">
-                        <span class="skill-letter" style="background: linear-gradient(135deg,#b71c1c,#7f0000)">FO</span>
-                        <span>Flow Omni 1.1 Flash</span>
-                    </div>
-                </div>
-                <div class="bar">
-                    <div class="info">
-                        <span class="skill-letter" style="background: linear-gradient(135deg,#1a237e,#283593)">Hig</span>
-                        <span>Higgsfield</span>
-                    </div>
-                </div>
-                <div class="bar">
-                    <div class="info">
-                        <span class="skill-letter" style="background: linear-gradient(135deg,#0d47a1,#1565c0)">HG</span>
-                        <span>Higgsfield Genjutsu</span>
-                    </div>
-                </div>
-                <div class="bar">
-                    <div class="info">
-                        <span class="skill-letter" style="background: linear-gradient(135deg,#00695c,#004d40)">Kl</span>
-                        <span>Kling AI</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- AI Image Generation Tools sub-label -->
-            <p class="skill-sub-label faded">Image Generation</p>
-            <div class="skills-row" style="margin-bottom:1.4rem;">
-                <div class="bar">
-                    <div class="info">
-                        <span class="skill-letter" style="background: linear-gradient(135deg,#f57c00,#e65100)">Leo</span>
-                        <span>Leonardo AI</span>
-                    </div>
-                </div>
-                <div class="bar">
-                    <div class="info">
-                        <span class="skill-letter" style="background: linear-gradient(135deg,#1877f2,#0d47a1)">Meta</span>
-                        <span>Meta AI</span>
-                    </div>
-                </div>
-                <div class="bar">
-                    <div class="info">
-                        <span class="skill-letter" style="background: linear-gradient(135deg,#1a73e8,#0d47a1)">Gem</span>
-                        <span>Gemini</span>
-                    </div>
-                </div>
-                <div class="bar">
-                    <div class="info">
-                        <span class="skill-letter" style="background: linear-gradient(135deg,#10a37f,#0a7a5f)">GPT</span>
-                        <span>ChatGPT</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Editing & Creative sub-label -->
-            <p class="skill-sub-label">Editing &amp; Creative</p>
-            <div class="skills-row">
-                <div class="bar">
-                    <div class="info">
-                        <span class="skill-letter" style="background: linear-gradient(135deg,#555,#333)">Cap</span>
-                        <span>CapCut</span>
-                    </div>
-                </div>
-                <div class="bar">
-                    <div class="info">
-                        <span class="skill-letter" style="background: linear-gradient(135deg,#e67e22,#c0392b)">VS</span>
-                        <span>Visual Storytelling</span>
-                    </div>
-                </div>
-                <div class="bar">
-                    <div class="info">
-                        <span class="skill-letter" style="background: linear-gradient(135deg,#6e4c7e,#4a2e5c)">PE</span>
-                        <span>Prompt Engineering</span>
-                    </div>
-                </div>
-                <div class="bar">
-                    <div class="info">
-                        <span class="skill-letter" style="background: linear-gradient(135deg,#1565c0,#0d47a1)">SM</span>
-                        <span>Social Media</span>
-                    </div>
-                </div>
-                <div class="bar">
-                    <div class="info">
-                        <span class="skill-letter" style="background: linear-gradient(135deg,#37474f,#1c313a)">CD</span>
-                        <span>Creative Direction</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Software Development -->
-        <div class="skill-category-block">
-            <h4 class="skill-category-title"><i class="fas fa-code" style="margin-right:0.6rem;opacity:0.8;"></i>Software Development</h4>
-            <div class="skills-row">
-                <div class="bar">
-                    <div class="info">
-                        <span class="skill-letter" style="background: linear-gradient(135deg,#3572A5,#1e4a6e)">Py</span>
-                        <span>Python</span>
-                    </div>
-                </div>
-                <div class="bar">
-                    <div class="info">
-                        <span class="skill-letter" style="background: linear-gradient(135deg,#f7df1e,#c9a800);color:#222">JS</span>
-                        <span>JavaScript</span>
-                    </div>
-                </div>
-                <div class="bar">
-                    <div class="info">
-                        <span class="skill-letter" style="background: linear-gradient(135deg,#e34c26,#bf3a1a)">H5</span>
-                        <span>HTML5</span>
-                    </div>
-                </div>
-                <div class="bar">
-                    <div class="info">
-                        <span class="skill-letter" style="background: linear-gradient(135deg,#2965f1,#1a4db5)">C3</span>
-                        <span>CSS3</span>
-                    </div>
-                </div>
-                <div class="bar">
-                    <div class="info">
-                        <span class="skill-letter" style="background: linear-gradient(135deg,#009688,#00695c)">FA</span>
-                        <span>FastAPI</span>
-                    </div>
-                </div>
-                <div class="bar">
-                    <div class="info">
-                        <span class="skill-letter" style="background: linear-gradient(135deg,#092e20,#0c4b33)">Dj</span>
-                        <span>Django</span>
-                    </div>
-                </div>
-                <div class="bar">
-                    <div class="info">
-                        <span class="skill-letter" style="background: linear-gradient(135deg,#ff2d20,#c0211a)">Fl</span>
-                        <span>Flask</span>
-                    </div>
-                </div>
-                <div class="bar">
-                    <div class="info">
-                        <span class="skill-letter" style="background: linear-gradient(135deg,#000,#333)">Nx</span>
-                        <span>Next.js</span>
-                    </div>
-                </div>
-                <div class="bar">
-                    <div class="info">
-                        <span class="skill-letter" style="background: linear-gradient(135deg,#4479a1,#2d5c7d)">SQL</span>
-                        <span>MySQL</span>
-                    </div>
-                </div>
-                <div class="bar">
-                    <div class="info">
-                        <span class="skill-letter" style="background: linear-gradient(135deg,#f05032,#b53a23)">Git</span>
-                        <span>Git</span>
-                    </div>
-                </div>
-                <div class="bar">
-                    <div class="info">
-                        <span class="skill-letter" style="background: linear-gradient(135deg,#ee4c2c,#b5301a)">PT</span>
-                        <span>PyTorch</span>
-                    </div>
-                </div>
-                <div class="bar">
-                    <div class="info">
-                        <span class="skill-letter" style="background: linear-gradient(135deg,#76b900,#4d7a00)">CU</span>
-                        <span>CUDA</span>
-                    </div>
-                </div>
-                <div class="bar">
-                    <div class="info">
-                        <span class="skill-letter" style="background: linear-gradient(135deg,#217346,#155230)">XL</span>
-                        <span>openpyxl</span>
-                    </div>
-                </div>
-                <div class="bar">
-                    <div class="info">
-                        <span class="skill-letter" style="background: linear-gradient(135deg,#7952b3,#563d7c)">Bs</span>
-                        <span>Bootstrap</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-    </div>
-</section>
-<!-- skills section ends -->
-
-
-<!-- photography section starts -->
-<section class="work" id="photography">
-
-  <h2 class="heading"><i class="fas fa-camera"></i> Photography &amp; <span>Visual Exploration</span></h2>
-
-  <p style="text-align:center; color:rgba(255,255,255,0.65); font-family:'Nunito',sans-serif; font-size:1.45rem; margin-top:-1rem; margin-bottom:2rem; max-width:700px; margin-left:auto; margin-right:auto;">
-    I'm drawn to the visual — skies, storms, light. Photography is a personal passion and something I'd love to develop further in a professional environment.
-  </p>
-
-  <div class="box-container" style="grid-template-columns: repeat(auto-fill, minmax(26rem, 1fr));">
-
-    <div class="box photo-card">
-      <div class="photo-img-wrap">
-        <img draggable="false" src="photo/img/1.jpg" alt="Photography 1" />
-      </div>
-    </div>
-
-    <div class="box photo-card">
-      <div class="photo-img-wrap">
-        <img draggable="false" src="photo/img/2.jpg" alt="Photography 2" />
-      </div>
-    </div>
-
-    <div class="box photo-card">
-      <div class="photo-img-wrap">
-        <img draggable="false" src="photo/img/4.jpg" alt="Photography 4" />
-      </div>
-    </div>
-
-    <div class="box photo-card">
-      <div class="photo-img-wrap">
-        <img draggable="false" src="photo/img/5.jpg" alt="Photography 5" />
-      </div>
-    </div>
-
-  </div>
-
-</section>
-<!-- photography section ends -->
-
-
-<!-- contact section starts -->
-<section class="contact" id="contact">
-
-  <h2 class="heading"><i class="fas fa-headset"></i> Get in <span>Touch</span></h2>
-
-  <div class="container">
-    <div class="content">
-      <div class="image-box">
-        <img draggable="false" src="./assets/images/contact1.png" alt="Contact illustration">
-      </div>
-    <form id="contact-form">
-
-      <div class="form-group">
-        <div class="field">
-          <input type="text" name="name" placeholder="Name" required>
-          <i class='fas fa-user'></i>
-        </div>
-        <div class="field">
-          <input type="email" name="email" placeholder="Email" required>
-          <i class='fas fa-envelope'></i>
-        </div>
-        <div class="field">
-          <input type="text" name="phone" placeholder="Phone (optional)">
-          <i class='fas fa-phone-alt'></i>
-        </div>
-        <div class="message">
-        <textarea placeholder="Message" name="message" required></textarea>
-        <i class="fas fa-comment-dots"></i>
-        </div>
-        </div>
-      <div class="button-area">
-        <button type="submit">
-          Send <i class="fa fa-paper-plane"></i></button>
-      </div>
-    </form>
-  </div>
-  </div>
-</section>
-<!-- contact section ends -->
-
-
-<!-- footer section starts -->
-<section class="footer">
-
-  <div class="box-container">
-
-      <div class="box">
-          <h3>Anouar Bensmail</h3>
-          <p>AI Video Creator &amp; Software Development Technician based in Marrakech, Morocco. Currently creating AI-powered content at Peritus Legal Solutions.</p>
-          <p>Let's build something together.</p>
-      </div>
-
-      <div class="box">
-          <h3>Quick Links</h3>
-          <a href="#home"><i class="fas fa-chevron-circle-right"></i> Home</a>
-          <a href="#about"><i class="fas fa-chevron-circle-right"></i> About</a>
-          <a href="#ai-video"><i class="fas fa-chevron-circle-right"></i> AI Video</a>
-          <a href="#experience"><i class="fas fa-chevron-circle-right"></i> Experience</a>
-          <a href="#education"><i class="fas fa-chevron-circle-right"></i> Education</a>
-          <a href="#work"><i class="fas fa-chevron-circle-right"></i> Projects</a>
-          <a href="#skills"><i class="fas fa-chevron-circle-right"></i> Skills</a>
-          <a href="#photography"><i class="fas fa-chevron-circle-right"></i> Photography</a>
-          <a href="#contact"><i class="fas fa-chevron-circle-right"></i> Contact</a>
-      </div>
-
-      <div class="box">
-          <h3>Contact Info</h3>
-          <p><i class="fas fa-phone"></i>+212 771 845 747</p>
-          <p><i class="fas fa-envelope"></i>anouar.bensmail26@gmail.com</p>
-          <p><i class="fas fa-map-marker-alt"></i>Marrakech, Morocco</p>
-          <div class="share">
-              <a href="https://www.linkedin.com/in/rigel-anouar-8005a1343/" class="fab fa-linkedin" aria-label="LinkedIn" target="_blank"></a>
-              <a href="https://github.com/Rigel-anouar" class="fab fa-github" aria-label="GitHub" target="_blank"></a>
-              <a href="mailto:anouar.bensmail26@gmail.com" class="fas fa-envelope" aria-label="Email" target="_blank"></a>
-          </div>
-      </div>
-  </div>
-
-  <h1 class="credit">Designed with <i class="fa fa-heart pulse"></i> by <a href="https://www.linkedin.com/in/rigel-anouar-8005a1343/">Anouar Bensmail</a></h1>
-
-</section>
-<!-- footer section ends -->
-
-
-<!-- scroll top btn -->
-<a href="#home" aria-label="ScrollTop" class="fas fa-angle-up" id="scroll-top"></a>
-<!-- scroll back to top -->
-
-
-<!-- ==== ALL MAJOR JAVASCRIPT CDNS ==== -->
-<!-- jquery cdn -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-
-<!-- typed.js cdn -->
+<!-- ==================== SCRIPTS ==================== -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.5/typed.min.js" integrity="sha512-1KbKusm/hAtkX5FScVR5G36wodIMnVd/aP04af06iyQTkD17szAMGNmxfNH+tEuFp3Og/P5G32L1qEC47CZbUQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-
-<!-- particle.js links -->
 <script src="./assets/js/particles.min.js"></script>
 <script src="./assets/js/app.js"></script>
-
-<!-- vanilla tilt.js links -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js" integrity="sha512-SttpKhJqONuBVxbRcuH0wezjuX+BoFoli0yPsnrAADcHsQMW8rkR84ItFHGIkPvhnlRnE2FaifDOUw+EltbuHg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-
-<!-- scroll reveal anim -->
 <script src="https://unpkg.com/scrollreveal"></script>
-
-<!-- EmailJS -->
-<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
-
+<script src="./assets/js/projects-data.js"></script>
 <script src="./assets/js/script.js"></script>
 
 </body>
