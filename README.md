@@ -2,14 +2,15 @@
 
 <div align="center">
 
-![Portfolio Banner](./photo/banner.png)
+![Anouar Bensmail Portfolio Banner](./photo/banner.png)
 
-### **AI Video Creator · Cinematic Storytelling · Social Media Content · Software Development**
+### **AI Video Creation · Creative Digital Content · Commercial AI Production · Software Development**
 
 📍 Marrakech, Morocco &nbsp;|&nbsp; Currently at Peritus Legal Solutions (UK)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rigel-anouar-8005a1343/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rigel-anouar)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/rigel_anouar/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anouar.bensmail26@gmail.com)
 
 [**🌐 Live Portfolio**](https://rigel-anouar.github.io/Portfolio/) &nbsp;|&nbsp; [**📄 View CV**](https://rigel-anouar.github.io/Portfolio/cv.html)
@@ -20,219 +21,160 @@
 
 ## 👤 About Me
 
-I'm **Anouar Bensmail**, known creatively as **Rigel** — an AI Video Creator and Software Development Technician based in Marrakech, Morocco.
+I'm **Anouar Bensmail** — an AI Video Creator, Digital Content Producer, and Software Development Technician based in **Marrakech, Morocco**.
 
-I combine two professional strengths:
+I combine two complementary professional directions:
 
-**Creative** — AI-powered video production, cinematic visual storytelling, generative AI tools, creative direction and short-form social media content creation.
+- **Creative & AI Video Production** — AI-powered video generation, cinematic storytelling, commercial advertising production, short-form digital content, video editing, and social media carousel design.
+- **Software Development** — Full-stack web applications, Python automation, databases, and practical technical solutions built with clean engineering fundamentals.
 
-**Technical** — Full-stack software development, Python automation, AI-powered APIs and practical digital solutions.
-
-My current professional direction is AI video creation and content production, while my technical background in software development remains an active and important part of my identity.
+Open to **remote** and **in-person** opportunities where craft, clarity, and conditions are worthwhile.
 
 ---
 
-## 🎬 Featured AI Cinematic Project
+## 📊 Key Highlights
+
+> Personal cinematic achievements and commercial production output are tracked separately:
+
+| Achievement | Category |
+|-------------|----------|
+| **121K+ Views** | Personal cinematic project — *There Were Seven Sins. I Became The Eighth.* |
+| **80+ Video Advertisements Produced** | Personal commercial production output at Peritus Legal Solutions |
+| **19 Social Media Carousels Designed** | Personal commercial design output at Peritus Legal Solutions |
+
+---
+
+## 🎬 Personal Films · RIGEL
+
+Original AI-directed cinematic shorts exploring dark atmosphere, psychology, mythology, identity, and scale.
 
 <div align="center">
 
-<img src="./photo/vedio/posters/sins_poster.jpg" alt="There Were Seven Sins — Poster" width="320"/>
+<img src="./photo/vedio/posters/sins_poster.jpg" alt="There Were Seven Sins. I Became The Eighth." width="280"/>
 
-### THERE WERE SEVEN SINS. I BECAME THE EIGHTH.
+### There Were Seven Sins. I Became The Eighth.
 
-**AI Cinematic Video · Original Creative Concept**
+**121K+ Views** · *AI Cinematic Video · 9:16 Vertical · 0:59*
 
-> An original dark cinematic AI short featuring a solitary figure in a subway, a blood-red "SEVEN SINS" title overlay and the RIGEL creative brand. A tense, atmospheric visual narrative built entirely through AI-assisted generation, creative direction and cinematic editing.
-
-🎯 **50.7K+ views** reached in approximately **one week** after publication — and still growing at last check on November 1, 2026.
-
-> ⚠️ This achievement belongs to my **personal creative project**, not to Peritus Legal Solutions.
+> An original dark cinematic AI short exploring a mysterious concept inspired by the seven deadly sins and an unexpected eighth identity. Personal creative project — independent of Peritus Legal Solutions.
 
 [▶ Watch on the live portfolio](https://rigel-anouar.github.io/Portfolio/#ai-video)
 
 </div>
 
----
+### Selected Personal Shorts
 
-## 🎥 AI Video Projects
+| Film | Preview | Format | Description |
+|------|---------|--------|-------------|
+| **There Were Seven Sins. I Became The Eighth.** | <img src="./photo/vedio/posters/sins_poster.jpg" width="90"/> | `9:16` · 0:59 | Dark subway psychological narrative — **121K+ views**. |
+| **Keep smiling. They're watching.** | <img src="./photo/vedio/posters/keep_smiling_poster.jpg" width="130"/> | `16:9` · 0:45 | Atmospheric psychological drama exploring performative smiles and unseen scrutiny. |
+| **The Fallen Angel** | <img src="./photo/vedio/posters/result_poster.jpg" width="140"/> | `2.33:1` · 1:00 | Ultrawide painterly mythological cinematic study inspired by classical chiaroscuro. |
+| **One Among the Faceless** | <img src="./photo/vedio/posters/vedio1_poster.jpg" width="130"/> | `16:9` · 0:28 | Surreal visual meditation on individuality and conformity inside a faceless crowd. |
+| **The Last Crusade** | <img src="./photo/vedio/posters/vedio2_poster.jpg" width="100"/> | `1:1` · 0:29 | Dark fantasy battlefield cinematic staging a commander before an armored medieval army. |
 
-| Project | Visual | Description | Tools |
-|---------|--------|-------------|-------|
-| **There Were Seven Sins. I Became The Eighth.** | <img src="./photo/vedio/posters/sins_poster.jpg" width="120"/> | Dark cinematic vertical short — lone protagonist on a metro, atmospheric horror title overlay, RIGEL branding. ~59 seconds. **50.7K+ views in ~1 week.** | Flow Omni 1.1 Flash, CapCut |
-| **One Among the Faceless** | <img src="./photo/vedio/posters/vedio1_poster.jpg" width="120"/> | Surreal AI short — a figure in a dark suit standing at the centre of a vast crowd of faceless white-robed figures. Visual meditation on identity and conformity. ~28 seconds. | AI Video Generation, CapCut |
-| **The Last Crusade** | <img src="./photo/vedio/posters/vedio2_poster.jpg" width="120"/> | Epic dark fantasy cinematic — a young commander in a white crusader cloak leads a vast armored medieval army through a storm-lit battlefield. ~29 seconds. | AI Video Generation, CapCut |
-
----
-
-## 🎞 Personal Cinematic Project — In Development
-
-### THE PAPER BOAT — *We Were Going to See the World*
-
-**Status: 🔧 IN DEVELOPMENT**
-
-> "An original cinematic short film exploring childhood dreams, nostalgia and forgotten ambitions through the story of a handmade paper boat and a journey back to the past."
-
-This project is not yet published. No views or performance metrics apply to this film.
+> New personal films can be added in seconds by adding one object to [`assets/js/projects-data.js`](./assets/js/projects-data.js).
 
 ---
 
-## 🛠 Creative Tools & Technologies
+## 📢 Commercial AI Production
 
-### 🎬 AI Video Generation
-`Flow Omni 1.1 Flash` &nbsp; `Higgsfield` &nbsp; `Higgsfield Genjutsu` &nbsp; `Kling AI`
+A dedicated capabilities showcase presenting commercial advertising and digital content production workflows — **no confidential company videos, advertisements, or carousels are published**.
 
-### 🖼 AI Image Generation
-`Leonardo AI` &nbsp; `Meta AI` &nbsp; `Gemini` &nbsp; `ChatGPT`
-
-### ✂️ Video Editing
-`CapCut`
-
-### 🎨 Creative Skills
-`Visual Storytelling` &nbsp; `Creative Direction` &nbsp; `Prompt Engineering` &nbsp; `Cinematic Scene Planning` &nbsp; `AI Video Production` &nbsp; `Short-Form Social Media Content`
-
----
-
-## 💻 Software Development
-
-### Portfolio Tech Stack
-- **Frontend**: HTML5, CSS3 (Custom Properties), JavaScript (ES6), jQuery
-- **Libraries**: Particles.js, Typed.js, Vanilla Tilt.js, ScrollReveal
-- **Icons & Typography**: Font Awesome 5, Google Fonts (Poppins & Nunito)
-
-### Developer Skills
-- **Languages**: Python · JavaScript (ES6) · HTML5 · CSS3
-- **Frameworks & Backends**: FastAPI · Flask · Django · Next.js · Bootstrap 5 · Jinja2
-- **AI & Data**: PyTorch · CUDA · Prompt Engineering · openpyxl
-- **Databases**: MySQL · SQLite
-- **Tools**: Git · Selenium WebDriver · CustomTkinter
-
----
-
-## 🚀 Software Development Projects
-
-### 1. EduSystem Alpha — School Management Platform *(PFE)*
-Full-stack web application built as my final year project with MVC architecture, secure authentication (bcrypt + RBAC) across 4 user profiles, and an 8-table MySQL relational database.
-
-- **Autonomous DB Optimizer**: monitors MySQL `PERFORMANCE_SCHEMA`, detects SQL anti-patterns, generates recommendations through a 3-layer engine (index detection, query rewrite, impact prediction).
-- Dual LLM backend (local Ollama + cloud Groq with fallback). Validated across 58 test cases.
-- **Tech**: `Python` `Flask` `MySQL` `Jinja2` `Bootstrap 5` `Groq/LLM` `bcrypt`
-
----
-
-### 2. BEAT FORGE — Local AI Music Generator
-Real-time AI music generation API with CUDA acceleration, structured prompt intelligence, multi-candidate pipeline with heuristic scoring, and long-form audio rendering with crossfade mastering.
-
-- **Tech**: `FastAPI` `PyTorch` `Meta MusicGen` `Next.js` `CUDA`
-
----
-
-### 3. RIGEL — New Tab Chrome Extension
-Custom Chrome new tab replacing the default page with an immersive space UI — animated starfield via Canvas API, intelligent URL/search detection, real-time clock, adaptive background theming, glassmorphism design. Full Manifest V3 compliance.
-
-- **Tech**: `HTML5` `CSS3` `JavaScript (ES6)` `Canvas API` `LocalStorage` `Chrome MV3`
-
----
-
-### 4. Instagram Automation Tool
-Desktop application automating Instagram subscription management via Selenium WebDriver, with secure session persistence, modern CustomTkinter dark UI, multithreaded execution, and structured session logging.
-
-- **Tech**: `Python` `Selenium WebDriver` `CustomTkinter` `Multithreading`
-
----
-
-### 5. Professional Portfolio Website
-This portfolio — a custom responsive personal website featuring particle animations, scroll reveal effects, 3D card tilt physics and a working contact form.
-
-- **Tech**: `HTML5` `CSS3` `JavaScript` `Bootstrap`
+**Core capabilities:**
+Commercial AI Video Production · AI Advertising · Advertising Storytelling · AI Visual Generation · Short-Form Social Media Content · Creative Direction · Video Editing · Social Media Carousel Design · Visual Communication.
 
 ---
 
 ## 💼 Professional Experience
 
-### AI Video Creator & Social Media Content Creator
-**Peritus Legal Solutions** — UK-based · Marrakech, Morocco | *2026 – Present*
+### AI Video Creator & Social Media Content Creator — *Present*
+**Peritus Legal Solutions** · UK-based company · Marrakech, Morocco
 
-Creating AI-powered video content for social media platforms, developing creative concepts and visual storytelling, and producing short-form videos for TikTok, Instagram Reels and YouTube Shorts using AI generation tools and video editing software.
+- **80+ Video Advertisements Produced** for commercial digital marketing campaigns.
+- **19 Social Media Carousels Designed** for digital platforms.
+- Developed creative concepts, advertising narratives, realistic AI visuals, and short-form video edits targeted at the UK market.
+
+**Company & Associated Brands:**
+- **Peritus Legal Solutions** — UK-based company with operations in Marrakech, Morocco.
+- [**Tenant Support Helpline**](https://tenantsupporthelpline.co.uk/) — UK service (trading name of Alam Law Ltd, SRA-regulated) assisting social housing tenants with housing disrepair issues including damp & mould, leaks, property damage, and repair problems.
+- [**Criminal Injuries Helpline**](https://criminalinjurieshelpline.co.uk/) — UK service providing guidance and assistance for innocent victims of violent crime, assault, or abuse seeking compensation through the Criminal Injuries Compensation Authority (CICA) scheme.
+
+### Stagiaire Développeur en Automatisation — *2025*
+**Tectra** · Marrakech, Morocco
+
+- Built a Python automation tool extracting structured data from 300+ PDF files and generating formatted Excel reports via `openpyxl`.
+
+### Independent Software Developer — *2024 – Present*
+- Full-stack web platforms, AI backend APIs, browser extensions, and Python desktop automation tools.
 
 ---
 
-### Stagiaire Développeur en Automatisation
-**Tectra** — Marrakech, Morocco | *2025*
+## 💻 Software Development Projects
 
-Built an automated Python tool to extract identity and administrative data from PDF documents and generate structured Excel reports via `openpyxl`.
+| Project | Type | Stack |
+|---------|------|-------|
+| **EduSystem Alpha** | School Management Platform (PFE) | `Python` `Flask` `MySQL` `Jinja2` `Groq / Ollama` `Bootstrap` |
+| **BEAT FORGE** | Local AI Music Generator | `FastAPI` `PyTorch` `CUDA` `MusicGen` `Next.js` |
+| **RIGEL — New Tab Extension** | Chrome Extension (Manifest V3) | `HTML5` `CSS3` `JavaScript` `Canvas API` `LocalStorage` |
+| **Instagram Automation Tool** | Python Desktop Application | `Python` `Selenium` `CustomTkinter` `Multithreading` |
+| **Professional Portfolio** | Responsive Personal Website | `HTML5` `CSS3` `JavaScript` `Bootstrap` `Web3Forms` |
 
-- **Tech**: `Python` `openpyxl` `PDF Parsing` `Excel Automation`
+---
+
+## 🛠 Skills & Technologies
+
+- **Creative & AI:** AI Video Generation · AI Image Generation · Prompt Engineering · Creative Direction · Visual Storytelling · Commercial Advertising · Short-Form Content Production · Visual Composition
+- **AI Tools:** Higgsfield · Kling AI · Flow · Leonardo AI · Meta AI · Gemini · ChatGPT
+- **Video Editing:** CapCut · Video Editing · Sound Design · Visual Composition
+- **Software Development:** HTML5 · CSS3 · JavaScript · Bootstrap · Tailwind CSS · Python · Flask · MySQL · Git
 
 ---
 
 ## 🎓 Education
 
 | Diploma | Institution | Period | Status |
-|---------|------------|--------|--------|
-| **Technicien Spécialisé en Développement Informatique** (Web & Logiciel) | École Racine — Marrakech | 2024 – 2026 | ✅ Obtained October 2026 |
+|---------|-------------|--------|--------|
+| **Diplôme de Technicien Spécialisé en Développement Informatique** | École Racine — Marrakech | 2024 – 2026 | ✅ Diplôme obtenu |
 | **Baccalauréat Sciences Physiques** | Lycée Chkili — Marrakech | 2022 – 2023 | ✅ Completed |
 
 ---
 
-## 🌐 Languages
+## 📁 Project Structure
 
-| Language | Level |
-|----------|-------|
-| Arabic | Native |
-| English | B1 / Intermediate |
-| French | Basic |
-| German | Beginner — currently learning |
-
----
-
-## 📁 Local Development
-
-This is a static HTML/CSS/JS website — no build tools or package manager required.
-
-```bash
-# 1. Clone the repository
-git clone https://github.com/Rigel-anouar/Portfolio.git
-cd Portfolio
-
-# 2. Open directly in browser
-#    Double-click index.html
-#    — OR — serve with a local static server:
-npx serve .
-# Then open: http://localhost:3000
-
-# 3. For video playback, use a local server
-#    (browsers block local file:// video in some cases)
-```
-
-**Project structure:**
 ```
 Portfolio/
-├── index.html          # Main page
-├── cv.html             # Interactive CV (print-to-PDF)
-├── 404.html            # Custom 404 page
+├── index.html                  # Main portfolio (9 structured sections + Web3Forms contact)
+├── cv.html                     # Resume / CV
+├── 404.html                    # Custom 404 page
+├── projects/                   # Extended software projects page
 ├── assets/
-│   ├── css/style.css   # All styles
-│   ├── js/script.js    # Main JS (Typed.js, EmailJS, ScrollReveal)
+│   ├── css/style.css           # Unified responsive styles & modals/lightbox
+│   ├── js/
+│   │   ├── projects-data.js    # Central config for stats, films & project details
+│   │   ├── script.js           # Rendering, counters, modals, lightbox & Web3Forms
+│   │   ├── app.js              # Subtle hero starfield configuration
+│   │   └── particles.min.js
 │   └── images/
-├── photo/
-│   ├── vedio/          # AI video files + posters
-│   ├── img/            # Photography gallery
-│   └── me.jpeg         # Profile photo
-└── projects/           # Extended projects page
+└── photo/
+    ├── banner.png              # Portfolio banner & README preview
+    ├── img/                    # Personal photography (Visual Exploration)
+    └── vedio/                  # Personal AI cinematic videos & posters
 ```
 
 ---
 
 ## 📬 Contact
 
-- **Email**: [anouar.bensmail26@gmail.com](mailto:anouar.bensmail26@gmail.com)
-- **Phone**: +212 771 845 747
-- **LinkedIn**: [linkedin.com/in/rigel-anouar-8005a1343](https://www.linkedin.com/in/rigel-anouar-8005a1343/)
-- **GitHub**: [github.com/Rigel-anouar](https://github.com/Rigel-anouar)
-- **Location**: Marrakech, Morocco
+- **Portfolio Form:** [Send a direct message](https://rigel-anouar.github.io/Portfolio/#contact) *(powered by Web3Forms)*
+- **Email:** [anouar.bensmail26@gmail.com](mailto:anouar.bensmail26@gmail.com)
+- **Phone:** +212 771 845 747
+- **LinkedIn:** [linkedin.com/in/rigel-anouar-8005a1343](https://www.linkedin.com/in/rigel-anouar-8005a1343/)
+- **GitHub:** [github.com/Rigel-anouar](https://github.com/Rigel-anouar)
+- **Instagram:** [@rigel_anouar](https://www.instagram.com/rigel_anouar/)
+- **Location:** Marrakech, Morocco
 
 ---
 
 <div align="center">
-  <sub>Designed & Developed by Anouar Bensmail (Rigel) © 2026</sub>
+  <sub>© 2026 Anouar Bensmail</sub>
 </div>
